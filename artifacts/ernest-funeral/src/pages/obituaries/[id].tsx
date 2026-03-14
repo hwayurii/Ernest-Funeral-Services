@@ -1,7 +1,14 @@
 import { useParams, Link } from "wouter";
 import { useGetObituary } from "@workspace/api-client-react";
 import { Loader2, ArrowLeft, Calendar, MapPin, Heart } from "lucide-react";
-import { format, parseISO } from "date-fns";
+import { format } from "date-fns";
+
+function safeFormat(dateStr: string, fmt: string): string {
+  if (!dateStr) return dateStr;
+  const d = new Date(dateStr);
+  if (!isNaN(d.getTime())) return format(d, fmt);
+  return dateStr;
+}
 
 export default function ObituaryDetail() {
   const { id } = useParams<{ id: string }>();
@@ -33,7 +40,7 @@ export default function ObituaryDetail() {
             
             <h1 className="text-4xl md:text-5xl font-serif text-primary font-medium mb-3">{obit.name}</h1>
             <p className="text-lg text-muted-foreground italic mb-6">
-              {format(parseISO(obit.birthDate), 'MMMM d, yyyy')} — {format(parseISO(obit.deathDate), 'MMMM d, yyyy')}
+              {safeFormat(obit.birthDate, 'MMMM d, yyyy')} — {safeFormat(obit.deathDate, 'MMMM d, yyyy')}
             </p>
             <div className="w-16 h-1 bg-accent mx-auto" />
           </div>
@@ -53,7 +60,7 @@ export default function ObituaryDetail() {
                   <Calendar className="w-6 h-6 text-accent mr-4 shrink-0" />
                   <div>
                     <span className="block font-bold text-sm text-foreground uppercase tracking-wider mb-1">Date & Time</span>
-                    <span className="text-muted-foreground">{format(parseISO(obit.serviceDate), 'EEEE, MMMM d, yyyy @ h:mm a')}</span>
+                    <span className="text-muted-foreground">{safeFormat(obit.serviceDate, 'EEEE, MMMM d, yyyy @ h:mm a')}</span>
                   </div>
                 </div>
                 <div className="flex items-start">
