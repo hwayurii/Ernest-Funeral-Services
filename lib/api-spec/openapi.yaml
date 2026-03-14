@@ -11,6 +11,8 @@ tags:
     description: Health operations
   - name: services
     description: Funeral service packages
+  - name: packages
+    description: Funeral bundle packages
   - name: obituaries
     description: Obituary management
   - name: inquiries
@@ -46,6 +48,21 @@ paths:
                 type: array
                 items:
                   $ref: "#/components/schemas/FuneralService"
+
+  /packages:
+    get:
+      operationId: listPackages
+      tags: [packages]
+      summary: List all funeral bundle packages
+      responses:
+        "200":
+          description: List of packages
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/FuneralPackage"
 
   /obituaries:
     get:
@@ -188,6 +205,35 @@ components:
         - priceFrom
         - features
         - isPopular
+
+    FuneralPackage:
+      type: object
+      properties:
+        id:
+          type: integer
+        name:
+          type: string
+        tier:
+          type: string
+          enum: [essential, standard, premium]
+        description:
+          type: string
+        price:
+          type: number
+        includedServices:
+          type: array
+          items:
+            type: string
+        isFeatured:
+          type: boolean
+      required:
+        - id
+        - name
+        - tier
+        - description
+        - price
+        - includedServices
+        - isFeatured
 
     Obituary:
       type: object

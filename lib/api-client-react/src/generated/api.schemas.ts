@@ -33,6 +33,25 @@ export interface FuneralService {
   isPopular: boolean;
 }
 
+export type FuneralPackageTier =
+  (typeof FuneralPackageTier)[keyof typeof FuneralPackageTier];
+
+export const FuneralPackageTier = {
+  essential: "essential",
+  standard: "standard",
+  premium: "premium",
+} as const;
+
+export interface FuneralPackage {
+  id: number;
+  name: string;
+  tier: FuneralPackageTier;
+  description: string;
+  price: number;
+  includedServices: string[];
+  isFeatured: boolean;
+}
+
 export interface Obituary {
   id: number;
   name: string;

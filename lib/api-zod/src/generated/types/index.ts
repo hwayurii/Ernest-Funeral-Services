@@ -13,6 +13,8 @@ export * from "./createObituaryInput";
 export * from "./createPreplanningInput";
 export * from "./createPreplanningInputServicePreference";
 export * from "./errorResponse";
+export * from "./funeralPackage";
+export * from "./funeralPackageTier";
 export * from "./funeralService";
 export * from "./funeralServiceCategory";
 export * from "./healthStatus";
