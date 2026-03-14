@@ -30,6 +30,20 @@ export const ListServicesResponseItem = zod.object({
 export const ListServicesResponse = zod.array(ListServicesResponseItem);
 
 /**
+ * @summary List all funeral bundle packages
+ */
+export const ListPackagesResponseItem = zod.object({
+  id: zod.number(),
+  name: zod.string(),
+  tier: zod.enum(["essential", "standard", "premium"]),
+  description: zod.string(),
+  price: zod.number(),
+  includedServices: zod.array(zod.string()),
+  isFeatured: zod.boolean(),
+});
+export const ListPackagesResponse = zod.array(ListPackagesResponseItem);
+
+/**
  * @summary List all obituaries
  */
 export const ListObituariesResponseItem = zod.object({
