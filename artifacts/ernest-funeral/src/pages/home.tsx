@@ -107,7 +107,7 @@ export default function Home() {
               {
                 title: "Memorial Ceremonies",
                 desc: "Personalized celebrations of life focused on joyful memories.",
-                img: "https://images.unsplash.com/photo-1544833058-e70f66b0c208?auto=format&fit=crop&q=80&w=800"
+                img: `${import.meta.env.BASE_URL}images/services-memorial.png`
               }
             ].map((service, i) => (
               <motion.div 
