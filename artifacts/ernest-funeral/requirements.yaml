@@ -1,0 +1,27 @@
+packages:
+  "framer-motion": "For elegant, soft page transitions and scroll animations fitting the dignified theme"
+  "react-hook-form": "For robust form state management in Pre-planning and Contact forms"
+  "@hookform/resolvers": "For integrating Zod validation with react-hook-form"
+  "date-fns": "For formatting dates in obituaries"
+  "lucide-react": "Already in stack, but noting usage for elegant iconography"
+
+images:
+  - path: "artifacts/ernest-funeral/public/images/hero-landscape.png"
+    description: "Peaceful sunrise over a misty rolling hill landscape, soft warm golden light, dignified, serene, high quality photography style"
+    aspect_ratio: "16:9"
+  - path: "artifacts/ernest-funeral/public/images/services-burial.png"
+    description: "Elegant white floral arrangement on a polished mahogany wood surface, soft warm window lighting, respectful"
+    aspect_ratio: "4:3"
+  - path: "artifacts/ernest-funeral/public/images/services-cremation.png"
+    description: "Beautiful modern ceramic urn beside a single white rose, soft natural light, peaceful and elegant setting"
+    aspect_ratio: "4:3"
+  - path: "artifacts/ernest-funeral/public/images/about-building.png"
+    description: "Exterior of a historic, elegant estate home with classic architecture, manicured green lawns, warm welcoming lighting"
+    aspect_ratio: "16:9"
+  - path: "artifacts/ernest-funeral/public/images/pattern-bg.png"
+    description: "Very subtle seamless elegant damask or floral background texture, cream and light beige, low contrast"
+    aspect_ratio: "1:1"
+
+notes:
+  - "Using provided @workspace/api-client-react hooks for all API interactions."
+  - "Design follows an elegant, dignified, warm, and compassionate theme (navy, cream, gold)."

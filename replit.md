@@ -1,8 +1,17 @@
-# Workspace
+# Ernest Funeral Services Website
 
 ## Overview
 
-pnpm workspace monorepo using TypeScript. Each package manages its own dependencies.
+A full-stack transactional website for Ernest Funeral Services, built with React + Vite frontend and Express backend, using PostgreSQL for data persistence.
+
+## Features
+
+- **Home page**: Hero section, service overview, trust indicators
+- **Services page**: Browse funeral packages (burial, cremation, memorial, graveside) with pricing
+- **Obituaries**: View and submit obituaries for loved ones
+- **Pre-Planning**: Multi-step form to plan arrangements in advance
+- **Contact/Arrangements**: Inquiry form with immediate need options
+- **About**: Company history, team, accreditations
 
 ## Stack
 

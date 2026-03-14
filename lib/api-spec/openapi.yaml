@@ -1,15 +1,22 @@
 openapi: 3.1.0
 info:
-  # Do not change the title, if the title changes, the import paths will be broken
   title: Api
   version: 0.1.0
-  description: API specification
+  description: Ernest Funeral Services API
 servers:
   - url: /api
     description: Base API path
 tags:
   - name: health
     description: Health operations
+  - name: services
+    description: Funeral service packages
+  - name: obituaries
+    description: Obituary management
+  - name: inquiries
+    description: Contact and arrangement inquiries
+  - name: preplanning
+    description: Pre-planning form submissions
 paths:
   /healthz:
     get:
@@ -24,6 +31,117 @@ paths:
             application/json:
               schema:
                 $ref: "#/components/schemas/HealthStatus"
+
+  /services:
+    get:
+      operationId: listServices
+      tags: [services]
+      summary: List all funeral service packages
+      responses:
+        "200":
+          description: List of services
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/FuneralService"
+
+  /obituaries:
+    get:
+      operationId: listObituaries
+      tags: [obituaries]
+      summary: List all obituaries
+      responses:
+        "200":
+          description: List of obituaries
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/Obituary"
+    post:
+      operationId: createObituary
+      tags: [obituaries]
+      summary: Submit a new obituary
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/CreateObituaryInput"
+      responses:
+        "201":
+          description: Obituary created
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Obituary"
+
+  /obituaries/{id}:
+    get:
+      operationId: getObituary
+      tags: [obituaries]
+      summary: Get a single obituary by ID
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema:
+            type: integer
+      responses:
+        "200":
+          description: Obituary detail
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Obituary"
+        "404":
+          description: Not found
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorResponse"
+
+  /inquiries:
+    post:
+      operationId: submitInquiry
+      tags: [inquiries]
+      summary: Submit a contact or arrangement inquiry
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/CreateInquiryInput"
+      responses:
+        "201":
+          description: Inquiry submitted
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Inquiry"
+
+  /preplanning:
+    post:
+      operationId: submitPreplanning
+      tags: [preplanning]
+      summary: Submit a pre-planning form
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/CreatePreplanningInput"
+      responses:
+        "201":
+          description: Pre-planning form submitted
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/PreplanningSubmission"
+
 components:
   schemas:
     HealthStatus:
@@ -34,3 +152,229 @@ components:
       required:
         - status
 
+    ErrorResponse:
+      type: object
+      properties:
+        message:
+          type: string
+      required:
+        - message
+
+    FuneralService:
+      type: object
+      properties:
+        id:
+          type: integer
+        name:
+          type: string
+        category:
+          type: string
+          enum: [burial, cremation, memorial, graveside]
+        description:
+          type: string
+        priceFrom:
+          type: number
+        features:
+          type: array
+          items:
+            type: string
+        isPopular:
+          type: boolean
+      required:
+        - id
+        - name
+        - category
+        - description
+        - priceFrom
+        - features
+        - isPopular
+
+    Obituary:
+      type: object
+      properties:
+        id:
+          type: integer
+        name:
+          type: string
+        birthDate:
+          type: string
+        deathDate:
+          type: string
+        biography:
+          type: string
+        serviceDate:
+          type: string
+        serviceLocation:
+          type: string
+        photoUrl:
+          type: string
+          nullable: true
+        submittedAt:
+          type: string
+      required:
+        - id
+        - name
+        - birthDate
+        - deathDate
+        - biography
+        - serviceDate
+        - serviceLocation
+        - submittedAt
+
+    CreateObituaryInput:
+      type: object
+      properties:
+        name:
+          type: string
+        birthDate:
+          type: string
+        deathDate:
+          type: string
+        biography:
+          type: string
+        serviceDate:
+          type: string
+        serviceLocation:
+          type: string
+        photoUrl:
+          type: string
+          nullable: true
+        submitterName:
+          type: string
+        submitterEmail:
+          type: string
+        submitterPhone:
+          type: string
+      required:
+        - name
+        - birthDate
+        - deathDate
+        - biography
+        - serviceDate
+        - serviceLocation
+        - submitterName
+        - submitterEmail
+
+    CreateInquiryInput:
+      type: object
+      properties:
+        firstName:
+          type: string
+        lastName:
+          type: string
+        email:
+          type: string
+        phone:
+          type: string
+        inquiryType:
+          type: string
+          enum: [general, immediate_need, preplanning, cremation, burial, memorial]
+        message:
+          type: string
+        preferredContact:
+          type: string
+          enum: [phone, email]
+      required:
+        - firstName
+        - lastName
+        - email
+        - inquiryType
+        - message
+        - preferredContact
+
+    Inquiry:
+      type: object
+      properties:
+        id:
+          type: integer
+        firstName:
+          type: string
+        lastName:
+          type: string
+        email:
+          type: string
+        phone:
+          type: string
+          nullable: true
+        inquiryType:
+          type: string
+        message:
+          type: string
+        preferredContact:
+          type: string
+        submittedAt:
+          type: string
+      required:
+        - id
+        - firstName
+        - lastName
+        - email
+        - inquiryType
+        - message
+        - preferredContact
+        - submittedAt
+
+    CreatePreplanningInput:
+      type: object
+      properties:
+        firstName:
+          type: string
+        lastName:
+          type: string
+        dateOfBirth:
+          type: string
+        email:
+          type: string
+        phone:
+          type: string
+        address:
+          type: string
+        city:
+          type: string
+        state:
+          type: string
+        zipCode:
+          type: string
+        servicePreference:
+          type: string
+          enum: [burial, cremation, graveside, memorial, undecided]
+        additionalWishes:
+          type: string
+          nullable: true
+        hasExistingPolicy:
+          type: boolean
+      required:
+        - firstName
+        - lastName
+        - dateOfBirth
+        - email
+        - phone
+        - address
+        - city
+        - state
+        - zipCode
+        - servicePreference
+        - hasExistingPolicy
+
+    PreplanningSubmission:
+      type: object
+      properties:
+        id:
+          type: integer
+        firstName:
+          type: string
+        lastName:
+          type: string
+        email:
+          type: string
+        servicePreference:
+          type: string
+        submittedAt:
+          type: string
+      required:
+        - id
+        - firstName
+        - lastName
+        - email
+        - servicePreference
+        - submittedAt

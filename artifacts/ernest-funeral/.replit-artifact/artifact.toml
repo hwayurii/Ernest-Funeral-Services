@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "Ernest Funeral Services"
+version = "1.0.0"
+id = "artifacts/ernest-funeral"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+localPort = 19225
+name = "web"
+paths = ["/"]
+
+[services.development]
+run = "pnpm --filter @workspace/ernest-funeral run dev"
+
+[services.env]
+PORT = "19225"
+BASE_PATH = "/"
+
+[services.production]
+build = ["pnpm", "--filter", "@workspace/ernest-funeral", "run", "build"]
+publicDir = "artifacts/ernest-funeral/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
