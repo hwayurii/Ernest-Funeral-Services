@@ -3,9 +3,24 @@ import { Link } from "wouter";
 import { useListObituaries, useCreateObituary } from "@workspace/api-client-react";
 import { PageHeader } from "@/components/layout/PageHeader";
 import { Loader2, Search, Plus, Calendar } from "lucide-react";
-import { format, parseISO } from "date-fns";
+import { format } from "date-fns";
 import { Dialog, DialogContent, DialogHeader, DialogTitle, DialogTrigger } from "@/components/ui/dialog";
 import { useToast } from "@/hooks/use-toast";
+
+function safeFormatYear(dateStr: string): string {
+  if (!dateStr) return "";
+  const d = new Date(dateStr);
+  if (!isNaN(d.getTime())) return format(d, "yyyy");
+  const match = dateStr.match(/\b(1[89]\d{2}|20\d{2})\b/);
+  return match ? match[1] : dateStr;
+}
+
+function safeFormatDate(dateStr: string, fmt: string): string {
+  if (!dateStr) return dateStr;
+  const d = new Date(dateStr);
+  if (!isNaN(d.getTime())) return format(d, fmt);
+  return dateStr;
+}
 
 export default function Obituaries() {
   const { data: obituaries, isLoading, refetch } = useListObituaries();
@@ -76,12 +91,12 @@ export default function Obituaries() {
                 <div className="p-5 text-center">
                   <h3 className="font-serif text-xl text-primary font-medium mb-1 truncate">{obit.name}</h3>
                   <p className="text-sm text-muted-foreground mb-4">
-                    {format(parseISO(obit.birthDate), 'yyyy')} - {format(parseISO(obit.deathDate), 'yyyy')}
+                    {safeFormatYear(obit.birthDate)} - {safeFormatYear(obit.deathDate)}
                   </p>
                   <div className="w-8 h-[1px] bg-accent mx-auto mb-4" />
                   <p className="text-xs text-foreground/80 flex items-center justify-center">
                     <Calendar className="w-3 h-3 mr-1" />
-                    Service: {format(parseISO(obit.serviceDate), 'MMM d, yyyy')}
+                    Service: {safeFormatDate(obit.serviceDate, 'MMM d, yyyy')}
                   </p>
                 </div>
               </Link>
