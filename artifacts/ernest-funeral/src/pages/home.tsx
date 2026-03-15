@@ -25,11 +25,11 @@ export default function Home() {
               transition={{ duration: 0.8 }}
             >
               <h1 className="text-4xl sm:text-5xl lg:text-6xl font-serif text-white font-medium leading-tight mb-6">
-                Honoring Lives, <br />
-                <span className="text-accent italic">Comforting Hearts</span>
+                Because every family deserves a <span className="text-accent italic">heartfelt and affordable farewell</span>
               </h1>
               <p className="text-lg sm:text-xl text-white/90 mb-10 font-light leading-relaxed">
-                Providing dignified, compassionate funeral and memorial services to our community since 1982. We are here to guide you through life's most difficult moments.
+                Ernest Funeral Services — Honoring your loved ones with compassion and respect since 1996.<br />
+                Serving families locally and abroad — with branches in Bacoor, Imus &amp; Kawit, Cavite.
               </p>
               
               <div className="flex flex-col sm:flex-row gap-4">
