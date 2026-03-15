@@ -7,6 +7,7 @@ import { Layout } from "@/components/layout/Layout";
 // Pages
 import Home from "@/pages/home";
 import Services from "@/pages/services";
+import Packages from "@/pages/packages";
 import Obituaries from "@/pages/obituaries";
 import ObituaryDetail from "@/pages/obituaries/[id]";
 import PrePlanning from "@/pages/pre-planning";
@@ -28,6 +29,7 @@ function Router() {
     <Switch>
       <Route path="/" component={Home} />
       <Route path="/services" component={Services} />
+      <Route path="/packages" component={Packages} />
       <Route path="/obituaries" component={Obituaries} />
       <Route path="/obituaries/:id" component={ObituaryDetail} />
       <Route path="/pre-planning" component={PrePlanning} />
