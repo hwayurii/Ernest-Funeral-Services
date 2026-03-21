@@ -13,7 +13,11 @@ router.get("/packages", async (_req, res) => {
       tier: p.tier,
       description: p.description,
       price: Number(p.price),
-      includedServices: p.includedServices as string[],
+      includedServices: Array.isArray(p.includedServices)
+        ? p.includedServices
+        : typeof p.includedServices === "string"
+          ? JSON.parse(p.includedServices)
+          : [],
       isFeatured: p.isFeatured,
     })));
   } catch (err) {
