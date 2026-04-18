@@ -77,6 +77,11 @@ export default function Services() {
     },
   ];
 
+  const packageGallery = packageDeals.map((deal) => ({
+    title: deal.title,
+    image: `${import.meta.env.BASE_URL}images/services-burial.png`,
+  }));
+
   return (
     <main className="flex-1 bg-background pb-24">
       <PageHeader 
@@ -126,27 +131,17 @@ export default function Services() {
             Failed to load services. Please try again later.
           </div>
         ) : (
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
-            {packageDeals.map((deal) => (
-              <div key={deal.title} className="bg-white border border-border rounded-2xl p-6 shadow-sm">
-                <div className="flex flex-col gap-2 mb-4">
-                  <h3 className="font-serif text-2xl text-primary">{deal.title}</h3>
-                  <p className="text-sm text-muted-foreground">{deal.subtitle}</p>
-                  <p className="text-lg font-semibold text-primary">{deal.amount}</p>
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-10">
+            {packageGallery.map((deal) => (
+              <div key={deal.title} className="flex flex-col items-center text-center">
+                <div className="w-full aspect-[4/3] bg-white border border-border rounded-2xl shadow-sm overflow-hidden mb-4">
+                  <img
+                    src={deal.image}
+                    alt={deal.title}
+                    className="w-full h-full object-cover"
+                  />
                 </div>
-                {deal.items.length > 0 && (
-                  <ul className="space-y-3">
-                    {deal.items.map((item) => (
-                      <li key={item} className="flex items-start gap-3 text-sm text-foreground">
-                        <Check className="w-4 h-4 text-accent mt-0.5 shrink-0" />
-                        <span>{item}</span>
-                      </li>
-                    ))}
-                  </ul>
-                )}
-                {!deal.items.length && (
-                  <p className="text-sm text-muted-foreground">Pricing depends on negotiation or agreement.</p>
-                )}
+                <h3 className="font-serif text-xl text-primary">{deal.title}</h3>
               </div>
             ))}
           </div>
