@@ -5,10 +5,10 @@ export function Footer() {
   return (
     <footer className="bg-primary text-primary-foreground pt-16 pb-8 border-t-4 border-accent">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-16 mb-12">
           
           {/* Brand */}
-          <div>
+          <div className="max-w-sm">
             <div className="flex flex-col mb-6">
               <span className="font-serif text-3xl font-semibold text-white tracking-tight">
                 Ernest
@@ -25,7 +25,7 @@ export function Footer() {
           </div>
 
           {/* Contact */}
-          <div>
+          <div className="max-w-sm">
             <h3 className="font-serif text-lg font-medium text-white mb-6">Contact Us</h3>
             <ul className="space-y-4 text-sm text-primary-foreground/80">
               <li className="flex items-start">
@@ -52,7 +52,7 @@ export function Footer() {
           </div>
 
           {/* Quick Links */}
-          <div>
+          <div className="max-w-sm">
             <h3 className="font-serif text-lg font-medium text-white mb-6">Quick Links</h3>
             <ul className="space-y-3 text-sm">
               <li><Link href="/services" className="text-primary-foreground/80 hover:text-accent transition-colors">Our Services</Link></li>
