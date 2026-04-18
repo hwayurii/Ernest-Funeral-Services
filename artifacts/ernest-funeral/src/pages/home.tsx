@@ -91,7 +91,7 @@ export default function Home() {
             </p>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-5xl mx-auto justify-items-center">
             {/* Hardcoded highlights for homepage, actual data is on /services */}
             {[
               {
@@ -111,7 +111,7 @@ export default function Home() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ delay: i * 0.1 }}
-                className="group bg-white rounded-lg overflow-hidden shadow-sm hover:shadow-elegant transition-all border border-border/50"
+                className="group bg-white rounded-lg overflow-hidden shadow-sm hover:shadow-elegant transition-all border border-border/50 max-w-md w-full"
               >
                 <div className="h-64 overflow-hidden">
                   {/* landing page service example */}
