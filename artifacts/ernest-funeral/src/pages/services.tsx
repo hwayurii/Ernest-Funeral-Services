@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { useListServices } from "@workspace/api-client-react";
 import { PageHeader } from "@/components/layout/PageHeader";
-import { Loader2, Check, CalendarDays, Sparkles, Waves, Armchair, GlassWater, ClipboardList } from "lucide-react";
+import { Loader2, Check } from "lucide-react";
 
 export default function Services() {
   const { data: services, isLoading, error } = useListServices();
@@ -126,7 +126,7 @@ export default function Services() {
             ))}
           </div>
         </section>
-        
+
         {/* Filters */}
         <div className="flex flex-wrap justify-center gap-2 mb-12">
           {categories.map((cat) => (
