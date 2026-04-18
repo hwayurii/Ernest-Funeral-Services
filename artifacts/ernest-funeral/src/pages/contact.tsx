@@ -210,7 +210,7 @@ export default function Contact() {
                 <img src={gcashQr} alt="GCash QR code" className="w-full h-full object-contain" />
               </div>
               <div>
-                <h3 className="font-serif text-2xl text-primary mb-2">GCash payment support</h3>
+                <h3 className="font-serif text-2xl text-primary mb-2">Guarantee letter support</h3>
                 <p className="text-muted-foreground text-sm">We accept cash, GCash, and guarantee letters with these requirements:</p>
                 <ul className="mt-3 space-y-2 text-sm text-muted-foreground list-disc pl-5">
                   <li>Must be issued by the LGU</li>
