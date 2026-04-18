@@ -205,22 +205,15 @@ export default function Contact() {
             </div>
           </div>
           <div className="lg:col-span-3 bg-secondary/40 border border-border rounded-xl p-6 mt-4">
-            <div className="flex flex-col md:flex-row md:items-center gap-6">
-              <div className="w-24 h-24 rounded-xl overflow-hidden bg-white border border-border shrink-0">
-                <img src={gcashQr} alt="GCash QR code" className="w-full h-full object-contain" />
-              </div>
-              <div>
-                <h3 className="font-serif text-2xl text-primary mb-2">Guarantee letter support</h3>
-                <p className="text-muted-foreground text-sm">We accept cash, GCash, and guarantee letters with these requirements:</p>
-                <ul className="mt-3 space-y-2 text-sm text-muted-foreground list-disc pl-5">
-                  <li>Must be issued by the LGU</li>
-                  <li>Addressed to Ernest Funeral Services</li>
-                  <li>Must clearly state the name of the deceased</li>
-                  <li>Must clearly state the approved financial assistance amount</li>
-                  <li>Must clearly state the signature of the authorized official</li>
-                </ul>
-              </div>
-            </div>
+            <h3 className="font-serif text-2xl text-primary mb-2">Guarantee letter support</h3>
+            <p className="text-muted-foreground text-sm">We accept cash, GCash, and guarantee letters with these requirements:</p>
+            <ul className="mt-3 space-y-2 text-sm text-muted-foreground list-disc pl-5">
+              <li>Must be issued by the LGU</li>
+              <li>Addressed to Ernest Funeral Services</li>
+              <li>Must clearly state the name of the deceased</li>
+              <li>Must clearly state the approved financial assistance amount</li>
+              <li>Must clearly state the signature of the authorized official</li>
+            </ul>
           </div>
 
         </div>
