@@ -100,7 +100,7 @@ export default function Services() {
 
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
             {packageDeals.map((deal) => (
-              <a key={deal.title} href="#payment-section" className="bg-white border border-border rounded-2xl p-6 shadow-sm block hover:shadow-elegant transition-shadow">
+              <a key={deal.title} href="/contact#payment-section" className="bg-white border border-border rounded-2xl p-6 shadow-sm block hover:shadow-elegant transition-shadow">
                 <div className="flex flex-col gap-2 mb-4">
                   <h3 className="font-serif text-2xl text-primary">{deal.title}</h3>
                   <p className="text-sm text-muted-foreground">{deal.subtitle}</p>
@@ -146,27 +146,6 @@ export default function Services() {
             ))}
           </div>
         )}
-
-        <section id="payment-section" className="mt-20 scroll-mt-28">
-          <div className="max-w-3xl mx-auto bg-white border border-border rounded-2xl p-8 shadow-sm">
-            <h2 className="font-serif text-3xl text-primary mb-3">Payment</h2>
-            <p className="text-muted-foreground mb-6">You can pay here for your selected package.</p>
-            <div className="space-y-4 text-sm text-foreground">
-              <div>
-                <strong className="block text-primary mb-1">Cash</strong>
-                <span>Accepted on-site.</span>
-              </div>
-              <div>
-                <strong className="block text-primary mb-1">GCash</strong>
-                <span>Supported through our contact page if needed.</span>
-              </div>
-              <div>
-                <strong className="block text-primary mb-1">Guarantee Letter</strong>
-                <span>Must be issued by the LGU and addressed to Ernest Funeral Services.</span>
-              </div>
-            </div>
-          </div>
-        </section>
       </div>
     </main>
   );
