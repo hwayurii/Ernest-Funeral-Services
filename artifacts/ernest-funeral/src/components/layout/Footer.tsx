@@ -56,7 +56,6 @@ export function Footer() {
             <h3 className="font-serif text-lg font-medium text-white mb-6">Quick Links</h3>
             <ul className="space-y-3 text-sm">
               <li><Link href="/services" className="text-primary-foreground/80 hover:text-accent transition-colors">Our Services</Link></li>
-              <li><Link href="/packages" className="text-primary-foreground/80 hover:text-accent transition-colors">Funeral Packages</Link></li>
               <li><Link href="/obituaries" className="text-primary-foreground/80 hover:text-accent transition-colors">Obituaries &amp; Tributes</Link></li>
               <li><Link href="/about" className="text-primary-foreground/80 hover:text-accent transition-colors">About Our Family</Link></li>
             </ul>

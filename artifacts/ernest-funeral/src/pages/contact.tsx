@@ -135,7 +135,7 @@ export default function Contact() {
           <div className="lg:col-span-2">
             <div className="bg-white p-8 md:p-10 rounded-xl border border-border shadow-sm">
               <h2 className="font-serif text-3xl text-primary mb-2">Send us a message</h2>
-              <p className="text-muted-foreground mb-8">Fill out the form below and a member of our team will contact you. For payments, we accept GCash and may share the QR code during confirmation.</p>
+              <p className="text-muted-foreground mb-8">Fill out the form below and a member of our team will contact you. For payments, we accept cash, GCash, and guarantee letters issued by the LGU addressed to Ernest Funeral Services.</p>
 
               <form onSubmit={handleSubmit(onSubmit)} className="space-y-6">
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
@@ -207,7 +207,14 @@ export default function Contact() {
               </div>
               <div>
                 <h3 className="font-serif text-2xl text-primary mb-2">GCash payment support</h3>
-                <p className="text-muted-foreground text-sm">Send your inquiry first, then we’ll provide the GCash QR code and payment instructions for your chosen arrangement.</p>
+                <p className="text-muted-foreground text-sm">We accept cash, GCash, and guarantee letters with these requirements:</p>
+                <ul className="mt-3 space-y-2 text-sm text-muted-foreground list-disc pl-5">
+                  <li>Must be issued by the LGU</li>
+                  <li>Addressed to Ernest Funeral Services</li>
+                  <li>Must clearly state the name of the deceased</li>
+                  <li>Must clearly state the approved financial assistance amount</li>
+                  <li>Must clearly state the signature of the authorized official</li>
+                </ul>
               </div>
             </div>
           </div>
