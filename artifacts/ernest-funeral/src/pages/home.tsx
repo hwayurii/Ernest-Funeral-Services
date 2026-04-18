@@ -133,22 +133,6 @@ export default function Home() {
         </div>
       </section>
 
-      {/* CTA Section */}
-      <section className="py-24 bg-primary text-white text-center px-4 relative overflow-hidden">
-        <div className="absolute inset-0 bg-black/20" />
-        <div className="relative z-10 max-w-3xl mx-auto">
-          <h2 className="text-3xl md:text-4xl font-serif font-medium mb-6">Plan for Peace of Mind</h2>
-          <p className="text-lg text-white/80 mb-10 font-light">
-            Pre-planning your arrangements relieves your family of emotional and financial burdens during their time of grief. Start the conversation today.
-          </p>
-          <Link 
-            href="/pre-planning"
-            className="inline-block px-8 py-4 bg-accent text-white rounded font-medium hover:bg-white hover:text-primary transition-colors shadow-lg"
-          >
-            Start Pre-Planning
-          </Link>
-        </div>
-      </section>
     </main>
   );
 }
