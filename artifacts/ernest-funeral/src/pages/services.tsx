@@ -16,6 +16,7 @@ export default function Services() {
   return (
     <main className="flex-1 bg-background pb-24">
       <PageHeader 
+        id="services-top"
         title="Our Services" 
         description="Thoughtfully curated packages to honor your loved one."
       />
