@@ -61,14 +61,14 @@ export default function Packages() {
           </div>
         ) : (
           <>
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-8 items-start max-w-4xl mx-auto">
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-8 items-start max-w-4xl mx-auto justify-items-center">
               {sorted.map((pkg, i) => (
                 <motion.div
                   key={pkg.id}
                   initial={{ opacity: 0, y: 24 }}
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ duration: 0.5, delay: i * 0.1 }}
-                  className={`relative bg-white rounded-2xl border-2 overflow-hidden flex flex-col shadow-sm hover:shadow-elegant transition-all ${
+                  className={`relative bg-white rounded-2xl border-2 overflow-hidden flex flex-col shadow-sm hover:shadow-elegant transition-all max-w-md w-full ${
                     tierAccent[pkg.tier as keyof typeof tierAccent] ?? "border-border"
                   }`}
                 >
