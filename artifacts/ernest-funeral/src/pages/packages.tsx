@@ -17,6 +17,27 @@ const tierBadgeBg = {
   premium: "bg-primary text-white",
 };
 
+const packageLayout = {
+  essential: {
+    title: "Traditional Burial",
+    priceLabel: "₱20,000",
+    image: `${import.meta.env.BASE_URL}images/services-burial.png`,
+    blurb: "A dignified, practical arrangement for families who prefer a traditional service.",
+  },
+  standard: {
+    title: "Cremation Options",
+    priceLabel: "₱35,000",
+    image: `${import.meta.env.BASE_URL}images/services-cremation.png`,
+    blurb: "Flexible cremation arrangements with memorial service options and careful guidance.",
+  },
+  premium: {
+    title: "Memorial Ceremonies",
+    priceLabel: "₱55,000",
+    image: `${import.meta.env.BASE_URL}images/services-memorial.png`,
+    blurb: "A refined, personalized tribute service designed around your family’s wishes.",
+  },
+} as const;
+
 export default function Packages() {
   const { data: packages, isLoading, error } = useListPackages();
 
@@ -74,30 +95,30 @@ export default function Packages() {
                     </span>
 
                     <h2 className="font-serif text-2xl text-primary font-semibold mb-2">
-                      {pkg.name}
+                      {packageLayout[pkg.tier as keyof typeof packageLayout]?.title ?? pkg.name}
                     </h2>
 
                     <div className="mb-4">
                       <span className="text-4xl font-bold text-primary">
-                        ₱{pkg.price.toLocaleString()}
+                        {packageLayout[pkg.tier as keyof typeof packageLayout]?.priceLabel ?? `₱${pkg.price.toLocaleString()}`}
                       </span>
                       <span className="text-sm text-muted-foreground ml-1">flat rate</span>
                     </div>
 
                     <p className="text-sm text-muted-foreground leading-relaxed mb-6">
-                      {pkg.description}
+                      {packageLayout[pkg.tier as keyof typeof packageLayout]?.blurb ?? pkg.description}
                     </p>
 
                     <div className="h-[1px] bg-border mb-6" />
 
-                    <ul className="space-y-3">
+                    <div className="space-y-3">
                       {pkg.includedServices.map((item, idx) => (
-                        <li key={idx} className="flex items-start gap-3">
+                        <div key={idx} className="flex items-start gap-3">
                           <Check className="w-4 h-4 text-accent mt-0.5 shrink-0" />
                           <span className="text-sm text-foreground">{item}</span>
-                        </li>
+                        </div>
                       ))}
-                    </ul>
+                    </div>
                   </div>
 
                   <div className="p-6 border-t border-border bg-muted/20">
