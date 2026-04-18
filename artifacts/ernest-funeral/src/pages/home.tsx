@@ -1,3 +1,4 @@
+import { Link } from "wouter";
 import { motion } from "framer-motion";
 import { Heart, Shield, Clock } from "lucide-react";
 import { PageHeader } from "@/components/layout/PageHeader";
