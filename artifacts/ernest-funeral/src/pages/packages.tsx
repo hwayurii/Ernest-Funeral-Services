@@ -30,12 +30,6 @@ const packageLayout = {
     image: `${import.meta.env.BASE_URL}images/services-cremation.png`,
     blurb: "Flexible cremation arrangements with memorial service options and careful guidance.",
   },
-  premium: {
-    title: "Memorial Ceremonies",
-    priceLabel: "₱55,000",
-    image: `${import.meta.env.BASE_URL}images/services-memorial.png`,
-    blurb: "A refined, personalized tribute service designed around your family’s wishes.",
-  },
 } as const;
 
 export default function Packages() {
@@ -67,7 +61,7 @@ export default function Packages() {
           </div>
         ) : (
           <>
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-8 items-start">
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-8 items-start max-w-4xl mx-auto">
               {sorted.map((pkg, i) => (
                 <motion.div
                   key={pkg.id}
@@ -140,16 +134,15 @@ export default function Packages() {
             </div>
 
             <div className="mt-16 text-center bg-white border border-border rounded-2xl p-10">
-              <h3 className="font-serif text-2xl text-primary mb-3">Need something tailored?</h3>
+              <h3 className="font-serif text-2xl text-primary mb-3">Need assistance?</h3>
               <p className="text-muted-foreground mb-6 max-w-xl mx-auto text-sm leading-relaxed">
-                Every family is unique. Our team will work with you to create a custom arrangement that
-                fits both your wishes and your budget.
+                Contact us and we’ll help you choose from our available packages.
               </p>
               <Link
                 href="/contact"
                 className="inline-flex items-center justify-center px-8 py-3 bg-primary text-white rounded-lg font-medium hover:bg-primary/90 transition-all shadow-md"
               >
-                Contact Us for a Custom Quote
+                Contact Us
               </Link>
             </div>
           </>
