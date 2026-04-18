@@ -204,7 +204,7 @@ export default function Contact() {
               </form>
             </div>
           </div>
-          <div id="payment-section" className="lg:col-span-3 bg-secondary/40 border border-border rounded-xl p-6 mt-4 scroll-mt-28">
+          <div id="payment-section" className="lg:col-span-3 bg-secondary/40 border border-border rounded-xl p-6 scroll-mt-28">
             <h3 className="font-serif text-2xl text-primary mb-2">Guarantee letter support</h3>
             <p className="text-muted-foreground text-sm">We accept cash, GCash, and guarantee letters with these requirements:</p>
             <ul className="mt-3 space-y-2 text-sm text-muted-foreground list-disc pl-5">
