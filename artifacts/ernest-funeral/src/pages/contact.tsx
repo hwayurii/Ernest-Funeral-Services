@@ -21,6 +21,10 @@ type ContactForm = {
 export default function Contact() {
   const searchParams = new URLSearchParams(window.location.search);
   const typeParam = searchParams.get("type");
+  const inquiryOptions = [
+    CreateInquiryInputInquiryType.general,
+    CreateInquiryInputInquiryType.immediate_need,
+  ];
   
   const { mutate, isPending } = useSubmitInquiry();
   const { toast } = useToast();
@@ -164,7 +168,7 @@ export default function Contact() {
                   <div>
                     <label className="block text-sm font-medium mb-1">Nature of Inquiry *</label>
                     <select {...register("inquiryType")} className="w-full p-3 border rounded-md focus:ring-2 focus:ring-accent outline-none bg-muted/20 capitalize">
-                      {Object.values(CreateInquiryInputInquiryType).map(type => (
+                      {inquiryOptions.map(type => (
                         <option key={type} value={type}>{type.replace('_', ' ')}</option>
                       ))}
                     </select>
