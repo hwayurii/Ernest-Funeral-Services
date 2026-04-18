@@ -1,6 +1,7 @@
 import { useListServices } from "@workspace/api-client-react";
 import { PageHeader } from "@/components/layout/PageHeader";
 import { Check } from "lucide-react";
+import { Link } from "wouter";
 
 export default function Services() {
   const { data: services, isLoading, error } = useListServices();
@@ -100,7 +101,7 @@ export default function Services() {
 
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
             {packageDeals.map((deal) => (
-              <div key={deal.title} className="bg-white border border-border rounded-2xl p-6 shadow-sm">
+              <Link key={deal.title} href="/contact?type=immediate_need" className="bg-white border border-border rounded-2xl p-6 shadow-sm block hover:shadow-elegant transition-shadow">
                 <div className="flex flex-col gap-2 mb-4">
                   <h3 className="font-serif text-2xl text-primary">{deal.title}</h3>
                   <p className="text-sm text-muted-foreground">{deal.subtitle}</p>
@@ -119,7 +120,7 @@ export default function Services() {
                 {!deal.items.length && (
                   <p className="text-sm text-muted-foreground">Pricing depends on negotiation or agreement.</p>
                 )}
-              </div>
+              </Link>
             ))}
           </div>
         </section>
