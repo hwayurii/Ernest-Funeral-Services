@@ -39,12 +39,6 @@ export default function Home() {
                 >
                   Immediate Need
                 </Link>
-                <Link 
-                  href="/pre-planning"
-                  className="inline-flex items-center justify-center px-8 py-4 text-base font-medium rounded border border-white text-white hover:bg-white/10 transition-all"
-                >
-                  Plan Ahead
-                </Link>
               </div>
             </motion.div>
           </div>
