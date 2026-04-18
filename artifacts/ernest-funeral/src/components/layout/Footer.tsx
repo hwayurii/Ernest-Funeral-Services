@@ -18,7 +18,7 @@ export function Footer() {
               </span>
             </div>
             <p className="text-primary-foreground/80 text-sm leading-relaxed mb-6">
-              Honoring lives and comforting hearts with dignity, respect, and deep compassion for over 40 years. We are here for you when you need us most.
+              Serving families in Bacoor, Imus, and Kawit with dignity, care, and affordable arrangements since 1996.
             </p>
           </div>
 
@@ -28,11 +28,11 @@ export function Footer() {
             <ul className="space-y-4 text-sm text-primary-foreground/80">
               <li className="flex items-start">
                 <MapPin className="w-5 h-5 text-accent mr-3 shrink-0" />
-                <span>123 Peaceful Way<br />Harmony Valley, ST 12345</span>
+                <span>Bacoor, Imus &amp; Kawit, Cavite</span>
               </li>
               <li className="flex items-center">
                 <Phone className="w-5 h-5 text-accent mr-3 shrink-0" />
-                <span>1-800-555-ERNEST</span>
+                <span>Available through the contact form</span>
               </li>
               <li className="flex items-center">
                 <Mail className="w-5 h-5 text-accent mr-3 shrink-0" />
@@ -49,18 +49,11 @@ export function Footer() {
           <div>
             <h3 className="font-serif text-lg font-medium text-white mb-6">Quick Links</h3>
             <ul className="space-y-3 text-sm">
-              <li>
-                <Link href="/services" className="text-primary-foreground/80 hover:text-accent transition-colors">Our Services</Link>
-              </li>
-              <li>
-                <Link href="/obituaries" className="text-primary-foreground/80 hover:text-accent transition-colors">Obituaries & Tributes</Link>
-              </li>
-              <li>
-                <Link href="/pre-planning" className="text-primary-foreground/80 hover:text-accent transition-colors">Pre-Planning Guide</Link>
-              </li>
-              <li>
-                <Link href="/about" className="text-primary-foreground/80 hover:text-accent transition-colors">About Our Family</Link>
-              </li>
+              <li><Link href="/services" className="text-primary-foreground/80 hover:text-accent transition-colors">Our Services</Link></li>
+              <li><Link href="/packages" className="text-primary-foreground/80 hover:text-accent transition-colors">Funeral Packages</Link></li>
+              <li><Link href="/obituaries" className="text-primary-foreground/80 hover:text-accent transition-colors">Obituaries &amp; Tributes</Link></li>
+              <li><Link href="/pre-planning" className="text-primary-foreground/80 hover:text-accent transition-colors">Pre-Planning Guide</Link></li>
+              <li><Link href="/about" className="text-primary-foreground/80 hover:text-accent transition-colors">About Our Family</Link></li>
             </ul>
           </div>
 
@@ -68,7 +61,7 @@ export function Footer() {
           <div>
             <h3 className="font-serif text-lg font-medium text-white mb-6">Grief Support</h3>
             <p className="text-primary-foreground/80 text-sm mb-4">
-              We provide ongoing resources and support groups to help families navigate their journey of grief.
+              We offer compassionate guidance, payment support, and arrangements for immediate needs or future planning.
             </p>
             <Link 
               href="/contact" 
