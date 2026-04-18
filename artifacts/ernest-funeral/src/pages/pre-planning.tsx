@@ -3,7 +3,7 @@ import { useSubmitPreplanning } from "@workspace/api-client-react";
 import { useToast } from "@/hooks/use-toast";
 import { useForm } from "react-hook-form";
 import { CreatePreplanningInputServicePreference } from "@workspace/api-client-react/src/generated/api.schemas";
-import { Loader2, CheckCircle2 } from "lucide-react";
+import { Loader2, CheckCircle2, QrCode } from "lucide-react";
 import { useState } from "react";
 
 type PreplanningForm = {
@@ -57,6 +57,17 @@ export default function PrePlanning() {
       />
 
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 mt-12">
+        <div className="mb-8 bg-secondary/40 border border-border rounded-xl p-6">
+          <div className="flex items-start gap-4">
+            <div className="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center shrink-0">
+              <QrCode className="w-6 h-6 text-primary" />
+            </div>
+            <div>
+              <h2 className="font-serif text-2xl text-primary mb-2">Pre-planning made simple</h2>
+              <p className="text-muted-foreground text-sm">Complete this form and our team will reach out with package options, payment guidance, and the GCash QR code if needed.</p>
+            </div>
+          </div>
+        </div>
         {isSuccess ? (
           <div className="bg-white p-12 text-center rounded-xl border border-border shadow-sm">
             <div className="w-20 h-20 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-6">

@@ -5,7 +5,7 @@ import { useSubmitInquiry } from "@workspace/api-client-react";
 import { useToast } from "@/hooks/use-toast";
 import { useForm } from "react-hook-form";
 import { CreateInquiryInputInquiryType, CreateInquiryInputPreferredContact } from "@workspace/api-client-react/src/generated/api.schemas";
-import { MapPin, Phone, Mail, Clock, Loader2 } from "lucide-react";
+import { MapPin, Phone, Mail, Clock, Loader2, QrCode } from "lucide-react";
 
 type ContactForm = {
   firstName: string;
@@ -71,10 +71,10 @@ export default function Contact() {
             <div className="bg-primary text-white p-8 rounded-xl shadow-elegant">
               <h3 className="font-serif text-2xl mb-6">Immediate Need?</h3>
               <p className="text-white/80 text-sm mb-6 leading-relaxed">
-                If a death has occurred or is imminent, please call us right away. Our directors are standing by.
+                If a death has occurred or is imminent, please send an inquiry right away and our directors will respond promptly.
               </p>
-              <a href="tel:1-800-555-ERNEST" className="flex items-center justify-center w-full py-4 bg-accent hover:bg-accent/90 text-white rounded font-medium transition-colors text-lg">
-                <Phone className="w-5 h-5 mr-2" /> 1-800-555-ERNEST
+              <a href={`mailto:ernestfuneralhomes@gmail.com`} className="flex items-center justify-center w-full py-4 bg-accent hover:bg-accent/90 text-white rounded font-medium transition-colors text-lg">
+                <Mail className="w-5 h-5 mr-2" /> ernestfuneralhomes@gmail.com
               </a>
             </div>
 
@@ -87,7 +87,7 @@ export default function Contact() {
                   </div>
                   <div>
                     <strong className="block text-foreground mb-1">Address</strong>
-                    <span className="text-muted-foreground text-sm">123 Peaceful Way<br />Harmony Valley, ST 12345</span>
+                    <span className="text-muted-foreground text-sm">Bacoor, Imus &amp; Kawit, Cavite</span>
                   </div>
                 </li>
                 <li className="flex items-start">
@@ -96,7 +96,7 @@ export default function Contact() {
                   </div>
                   <div>
                     <strong className="block text-foreground mb-1">Email</strong>
-                    <span className="text-muted-foreground text-sm">care@ernestfuneral.com</span>
+                    <span className="text-muted-foreground text-sm">ernestfuneralhomes@gmail.com</span>
                   </div>
                 </li>
                 <li className="flex items-start">
@@ -105,7 +105,7 @@ export default function Contact() {
                   </div>
                   <div>
                     <strong className="block text-foreground mb-1">Office Hours</strong>
-                    <span className="text-muted-foreground text-sm">Mon-Fri: 9:00 AM - 5:00 PM<br />Sat-Sun: By Appointment</span>
+                    <span className="text-muted-foreground text-sm">Available 24/7 for arrangements and inquiries</span>
                   </div>
                 </li>
               </ul>
@@ -116,7 +116,7 @@ export default function Contact() {
           <div className="lg:col-span-2">
             <div className="bg-white p-8 md:p-10 rounded-xl border border-border shadow-sm">
               <h2 className="font-serif text-3xl text-primary mb-2">Send us a message</h2>
-              <p className="text-muted-foreground mb-8">Fill out the form below and a member of our team will contact you.</p>
+              <p className="text-muted-foreground mb-8">Fill out the form below and a member of our team will contact you. For payments, we accept GCash and may share the QR code during confirmation.</p>
 
               <form onSubmit={handleSubmit(onSubmit)} className="space-y-6">
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
@@ -179,6 +179,17 @@ export default function Contact() {
                   Send Message
                 </button>
               </form>
+            </div>
+          </div>
+          <div className="lg:col-span-3 bg-secondary/40 border border-border rounded-xl p-6 mt-4">
+            <div className="flex flex-col md:flex-row md:items-center gap-6">
+              <div className="w-16 h-16 rounded-full bg-primary/10 flex items-center justify-center shrink-0">
+                <QrCode className="w-8 h-8 text-primary" />
+              </div>
+              <div>
+                <h3 className="font-serif text-2xl text-primary mb-2">GCash payment support</h3>
+                <p className="text-muted-foreground text-sm">Send your inquiry first, then we’ll provide the GCash QR code and payment instructions for your chosen arrangement.</p>
+              </div>
             </div>
           </div>
 

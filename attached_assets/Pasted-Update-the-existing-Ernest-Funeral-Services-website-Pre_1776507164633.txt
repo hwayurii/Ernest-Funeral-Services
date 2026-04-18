@@ -1,0 +1,231 @@
+Update the existing Ernest Funeral Services website. Preserve the current design, layout, and visual identity. Do NOT alter the UI. Focus on refining the content, tone, and transactional flow to reflect a premium, dignified, and professional funeral service experience appropriate for families in the Philippines.
+
+BUSINESS PRINCIPLES (STRICT)
+Services are offered as complete, fixed packages only
+No customization or alterations to packages
+No life plans or installment-based services
+Website must be fully transactional and guided
+Payment options:
+Cash
+GCash
+Letter of Guarantee (Local Government Unit – Philippines)
+HOMEPAGE (HERO SECTION)
+
+Headline:
+“Because every life deserves a dignified and meaningful farewell”
+
+Subtext:
+“At Ernest Funeral Services, we provide compassionate, professional, and thoughtfully arranged funeral care for families in Bacoor, Imus, and Kawit, Cavite. Our complete service packages are designed to ease the burden during life’s most difficult moments—delivered with respect, care, and quiet excellence.”
+
+Buttons:
+
+“View Service Packages” → scroll to Packages
+“Immediate Assistance” → opens booking form
+SERVICES SECTION
+
+Present services with refined wording:
+
+Complete Funeral Arrangements
+Wake and Viewing Preparation
+Professional Embalming and Care
+Funeral Transportation Services
+Cremation Services
+
+Add statement:
+“All services are delivered through carefully designed, fixed packages to ensure clarity, consistency, and peace of mind for every family we serve.”
+
+PACKAGES SECTION
+
+Display each package as a premium card layout with clear hierarchy:
+
+Package Name
+Description
+Price
+Inclusions
+“Select This Package” button
+SPECIAL CASKET (FOR CHILDREN)
+
+Description:
+A respectfully designed casket for children, prepared with utmost care and sensitivity.
+
+Price:
+“Service amount available upon consultation”
+
+STARLET / STUCO PACKAGE
+
+Description:
+Half-glass casket with essential service inclusions for a simple yet dignified farewell.
+
+Price:
+₱35,000
+
+Inclusions:
+
+4 ceremonial candles
+2 floral arrangements (head and center placement)
+Water dispenser available throughout the wake until burial
+15 units (5-gallon) purified drinking water
+25 guest chairs
+YORK / JUNIOR PACKAGE
+
+Description:
+Full-glass casket paired with enhanced floral presentation and service support.
+
+Price:
+₱55,000
+
+Inclusions:
+
+4 ceremonial candles
+Garden-style floral arrangement
+Water dispenser available throughout the wake until burial
+20 units (5-gallon) purified drinking water
+25 guest chairs
+SCOUT / SENIOR PACKAGE
+
+Description:
+A refined full-glass casket package offering greater comfort and accommodation for visiting guests.
+
+Price:
+₱95,000
+
+Inclusions:
+
+4 ceremonial candles
+Garden-style floral arrangement
+Water dispenser available throughout the wake until burial
+25 units (5-gallon) purified drinking water
+30 guest chairs
+1 service table
+SEMI-METAL PACKAGE
+
+Description:
+A premium semi-metal casket package designed for a more distinguished and complete service experience.
+
+Price:
+₱150,000
+
+Inclusions:
+
+6 ceremonial candles
+Garden-style floral arrangement
+Water dispenser available throughout the wake until burial
+30 units (5-gallon) purified drinking water
+40 guest chairs
+2 service tables
+IMPORTED METAL CASKET PACKAGE
+
+Description:
+A high-end imported metal casket offering an elevated and distinguished final tribute.
+
+Price:
+₱200,000 – ₱250,000
+₱300,000 – ₱380,000
+
+Inclusions:
+
+Unlimited ceremonial candles
+Full floral arrangement
+Water dispenser available throughout the wake until burial
+Unlimited purified drinking water (5-gallon)
+Framed memorial photo
+4 service tables
+
+Add note:
+“All service packages are fixed and carefully structured to ensure a seamless and dignified experience. Customization is not available.”
+
+BOOKING SYSTEM
+
+Create a refined, easy-to-follow booking form:
+
+Fields:
+
+Full Name
+Contact Number
+Email Address
+Name of Deceased
+Date of Passing
+Preferred Service Date
+Selected Package
+Additional Notes
+
+After submission → proceed to payment selection
+
+PAYMENT OPTIONS
+
+Present in a clean, professional format:
+
+CASH PAYMENT
+
+“Payments may be settled directly at our office or through our authorized representatives.”
+
+GCASH PAYMENT
+
+Provide:
+
+Field for GCash reference number
+Upload option for proof of payment
+
+Instruction:
+“Kindly upload a clear copy of your payment confirmation for verification.”
+
+LETTER OF GUARANTEE (LGU – PHILIPPINES)
+
+Title:
+“Payment via Local Government Assistance (Letter of Guarantee)”
+
+Description:
+“We accept Letters of Guarantee issued by your local government unit to assist eligible families.”
+
+Requirements:
+
+Must be issued by the LGU
+Addressed to Ernest Funeral Services
+Must clearly state:
+Name of the deceased
+Approved financial assistance amount
+Signature of authorized official
+
+Required uploads:
+
+Letter of Guarantee
+Death Certificate or official certification
+Valid ID of claimant
+Barangay Certification
+Proof of indigency (if required)
+OBITUARIES SECTION
+
+Display:
+
+Name of the departed
+Wake location
+Schedule of services
+ABOUT PAGE
+
+Write in a refined tone:
+
+“Established in 1996, Ernest Funeral Services has been a trusted partner to families across Bacoor, Imus, and Kawit, Cavite. We are committed to providing dignified, compassionate, and professionally managed funeral services, ensuring that every farewell is handled with the utmost care and respect.”
+
+CONTACT PAGE
+
+Include:
+
+Contact number
+Email address
+Office location
+Map placeholder
+
+
+Ensure the entire experience feels:
+
+Calm
+Respectful
+Premium
+Easy to navigate
+
+User flow must be clear and guided:
+View Packages → Select → Book → Choose Payment → Submit
+
+for the gcash payment, attached is the qr code
+
+

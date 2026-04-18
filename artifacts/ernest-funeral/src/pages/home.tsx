@@ -28,8 +28,7 @@ export default function Home() {
                 Because every family deserves a <span className="text-accent italic">heartfelt and affordable farewell</span>
               </h1>
               <p className="text-lg sm:text-xl text-white/90 mb-10 font-light leading-relaxed">
-                Ernest Funeral Services — Honoring your loved ones with compassion and respect since 1996.<br />
-                Serving families locally and abroad — with branches in Bacoor, Imus &amp; Kawit, Cavite.
+                Ernest Funeral Services — Serving families in Bacoor, Imus &amp; Kawit, Cavite since 1996.
               </p>
               
               <div className="flex flex-col sm:flex-row gap-4">
