@@ -7,7 +7,7 @@ export default function Services() {
   const { data: services, isLoading, error } = useListServices();
   const [filter, setFilter] = useState<string>("all");
 
-  const categories = ["all", "burial", "cremation", "memorial", "graveside"];
+  const categories = ["all", "burial", "cremation"];
 
   const filteredServices = services?.filter(s => 
     filter === "all" ? true : s.category === filter
