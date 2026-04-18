@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useEffect } from "react";
 import { useLocation } from "wouter";
 import { PageHeader } from "@/components/layout/PageHeader";
 import { useSubmitInquiry } from "@workspace/api-client-react";
@@ -19,7 +19,6 @@ type ContactForm = {
 };
 
 export default function Contact() {
-  const [location] = useLocation();
   const searchParams = new URLSearchParams(window.location.search);
   const typeParam = searchParams.get("type");
   
@@ -71,7 +70,7 @@ export default function Contact() {
           <div className="lg:col-span-1 space-y-8">
             <div className="bg-primary text-white p-8 rounded-xl shadow-elegant">
               <h3 className="font-serif text-2xl mb-6">Immediate Need?</h3>
-              <p className="text-white/80 text-sm mb-6 leading-relaxed">
+                <p className="text-white/80 text-sm mb-6 leading-relaxed">
                 If a death has occurred or is imminent, please send an inquiry right away and our directors will respond promptly.
               </p>
               <a href="mailto:ernestfuneralservices@yahoo.com" className="flex items-center justify-center w-full py-4 bg-accent hover:bg-accent/90 text-white rounded font-medium transition-colors text-lg">
