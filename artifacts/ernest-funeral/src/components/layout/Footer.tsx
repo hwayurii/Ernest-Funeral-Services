@@ -62,19 +62,6 @@ export function Footer() {
             </ul>
           </div>
 
-          {/* Support */}
-          <div>
-            <h3 className="font-serif text-lg font-medium text-white mb-6">Grief Support</h3>
-            <p className="text-primary-foreground/80 text-sm mb-4">
-              We offer compassionate guidance, payment support, and arrangements for immediate needs or future planning.
-            </p>
-            <Link 
-              href="/contact" 
-              className="inline-block border border-accent text-accent hover:bg-accent hover:text-primary px-4 py-2 text-sm font-medium transition-colors"
-            >
-              Reach Out
-            </Link>
-          </div>
         </div>
 
         <div className="border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center text-xs text-primary-foreground/60">
