@@ -36,7 +36,7 @@ export function Footer() {
               </li>
               <li className="flex items-center">
                 <Mail className="w-5 h-5 text-accent mr-3 shrink-0" />
-                <span>care@ernestfuneral.com</span>
+                <span>ernestfuneralhomes@gmail.com</span>
               </li>
               <li className="flex items-start">
                 <Clock className="w-5 h-5 text-accent mr-3 shrink-0" />
