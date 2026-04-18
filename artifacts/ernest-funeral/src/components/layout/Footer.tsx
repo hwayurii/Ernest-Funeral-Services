@@ -18,7 +18,9 @@ export function Footer() {
               </span>
             </div>
             <p className="text-primary-foreground/80 text-sm leading-relaxed mb-6">
-              Serving families in Bacoor, Imus, and Kawit with dignity, care, and affordable arrangements since 1996.
+              Ernest Funeral Services — Honoring your loved ones with compassion and respect since 1996.
+              <br />
+              Serving families locally and abroad — with branches in Bacoor, Imus &amp; Kawit, Cavite.
             </p>
           </div>
 
@@ -32,11 +34,15 @@ export function Footer() {
               </li>
               <li className="flex items-center">
                 <Phone className="w-5 h-5 text-accent mr-3 shrink-0" />
-                <span>Available through the contact form</span>
+                <span>+63 46 434 7689</span>
               </li>
               <li className="flex items-center">
                 <Mail className="w-5 h-5 text-accent mr-3 shrink-0" />
-                <span>ernestfuneralhomes@gmail.com</span>
+                <span>ernestfuneralservices@yahoo.com</span>
+              </li>
+              <li className="flex items-center">
+                <Mail className="w-5 h-5 text-accent mr-3 shrink-0" />
+                <span>Ernest Funeral Services (Facebook)</span>
               </li>
               <li className="flex items-start">
                 <Clock className="w-5 h-5 text-accent mr-3 shrink-0" />
