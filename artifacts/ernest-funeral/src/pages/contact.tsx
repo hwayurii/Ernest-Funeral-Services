@@ -59,6 +59,7 @@ export default function Contact() {
   return (
     <main className="flex-1 bg-background pb-24">
       <PageHeader 
+        id="contact-top"
         title="Contact & Arrangements" 
         description="We are here to assist you 24 hours a day, 7 days a week."
       />

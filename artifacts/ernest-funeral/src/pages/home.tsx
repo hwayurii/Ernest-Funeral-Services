@@ -7,7 +7,7 @@ export default function Home() {
   return (
     <main className="flex-1 bg-background">
       {/* Hero Section */}
-      <section className="relative min-h-[90vh] flex items-center pt-20 overflow-hidden">
+      <section id="home-hero" className="relative min-h-[90vh] flex items-center pt-20 overflow-hidden">
         <div className="absolute inset-0 z-0">
           <img 
             src={`${import.meta.env.BASE_URL}images/hero-landscape.png`}
@@ -46,7 +46,7 @@ export default function Home() {
       </section>
 
       {/* Trust Indicators */}
-      <section className="py-16 bg-white border-b border-border/50">
+      <section id="home-trust" className="py-16 bg-white border-b border-border/50 scroll-mt-28">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             <div className="flex flex-col items-center text-center p-6">
@@ -75,7 +75,7 @@ export default function Home() {
       </section>
 
       {/* Featured Services Overview */}
-      <section className="py-24 bg-background bg-pattern">
+      <section id="home-services" className="py-24 bg-background bg-pattern scroll-mt-28">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center max-w-3xl mx-auto mb-16">
             <h2 className="text-3xl lg:text-4xl font-serif text-primary font-medium mb-4">Our Services</h2>
@@ -124,7 +124,7 @@ export default function Home() {
           
           <div className="mt-16 text-center">
             <Link 
-              href="/services"
+              href="/services#services-top"
               className="inline-flex px-8 py-3 border border-primary text-primary hover:bg-primary hover:text-white transition-colors rounded"
             >
               View All Packages

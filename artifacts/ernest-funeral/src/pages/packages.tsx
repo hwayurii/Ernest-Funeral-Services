@@ -46,6 +46,7 @@ export default function Packages() {
   return (
     <main className="flex-1 bg-background pb-24">
       <PageHeader
+        id="packages-top"
         title="Funeral Packages"
         description="Simple, transparent pricing — everything your family needs in one package."
       />
@@ -139,7 +140,7 @@ export default function Packages() {
                 Contact us and we’ll help you choose from our available packages.
               </p>
               <Link
-                href="/contact"
+                href="/contact#contact-top"
                 className="inline-flex items-center justify-center px-8 py-3 bg-primary text-white rounded-lg font-medium hover:bg-primary/90 transition-all shadow-md"
               >
                 Contact Us
