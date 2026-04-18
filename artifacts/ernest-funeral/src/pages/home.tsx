@@ -91,12 +91,14 @@ export default function Home() {
               {
                 title: "Traditional Burial",
                 desc: "Classic visitation, formal service, and graveside committal.",
-                img: `${import.meta.env.BASE_URL}images/services-burial.png`
+                img: `${import.meta.env.BASE_URL}images/services-burial.png`,
+                href: "/services#package-deals",
               },
               {
                 title: "Cremation Options",
                 desc: "Flexible choices from direct cremation to full memorial services.",
-                img: `${import.meta.env.BASE_URL}images/services-cremation.png`
+                img: `${import.meta.env.BASE_URL}images/services-cremation.png`,
+                href: "/services",
               }
             ].map((service, i) => (
               <motion.div 
@@ -107,6 +109,7 @@ export default function Home() {
                 transition={{ delay: i * 0.1 }}
                 className="group bg-white rounded-lg overflow-hidden shadow-sm hover:shadow-elegant transition-all border border-border/50 max-w-md w-full"
               >
+                <Link href={service.href} className="block">
                 <div className="h-64 overflow-hidden">
                   {/* landing page service example */}
                   <img src={service.img} alt={service.title} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" />
@@ -114,10 +117,11 @@ export default function Home() {
                 <div className="p-8">
                   <h3 className="font-serif text-2xl text-primary mb-3">{service.title}</h3>
                   <p className="text-muted-foreground mb-6">{service.desc}</p>
-                  <Link href="/services" className="inline-flex items-center text-accent font-medium hover:text-primary transition-colors">
+                  <span className="inline-flex items-center text-accent font-medium hover:text-primary transition-colors">
                     Learn More <ArrowRight className="ml-2 w-4 h-4" />
-                  </Link>
+                  </span>
                 </div>
+                </Link>
               </motion.div>
             ))}
           </div>
