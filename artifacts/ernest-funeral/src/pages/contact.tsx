@@ -6,6 +6,7 @@ import { useToast } from "@/hooks/use-toast";
 import { useForm } from "react-hook-form";
 import { CreateInquiryInputInquiryType, CreateInquiryInputPreferredContact } from "@workspace/api-client-react/src/generated/api.schemas";
 import { MapPin, Phone, Mail, Clock, Loader2, QrCode } from "lucide-react";
+import gcashQr from "@assets/48bb0201-d31a-4723-98c4-91c93ffbd262_1776507240616.jpg";
 
 type ContactForm = {
   firstName: string;
@@ -73,8 +74,8 @@ export default function Contact() {
               <p className="text-white/80 text-sm mb-6 leading-relaxed">
                 If a death has occurred or is imminent, please send an inquiry right away and our directors will respond promptly.
               </p>
-              <a href={`mailto:ernestfuneralhomes@gmail.com`} className="flex items-center justify-center w-full py-4 bg-accent hover:bg-accent/90 text-white rounded font-medium transition-colors text-lg">
-                <Mail className="w-5 h-5 mr-2" /> ernestfuneralhomes@gmail.com
+              <a href="mailto:ernestfuneralservices@yahoo.com" className="flex items-center justify-center w-full py-4 bg-accent hover:bg-accent/90 text-white rounded font-medium transition-colors text-lg">
+                <Mail className="w-5 h-5 mr-2" /> ernestfuneralservices@yahoo.com
               </a>
             </div>
 
@@ -96,7 +97,25 @@ export default function Contact() {
                   </div>
                   <div>
                     <strong className="block text-foreground mb-1">Email</strong>
-                    <span className="text-muted-foreground text-sm">ernestfuneralhomes@gmail.com</span>
+                    <span className="text-muted-foreground text-sm">ernestfuneralservices@yahoo.com</span>
+                  </div>
+                </li>
+                <li className="flex items-start">
+                  <div className="w-10 h-10 rounded-full bg-muted flex items-center justify-center shrink-0 mr-4">
+                    <Phone className="w-5 h-5 text-accent" />
+                  </div>
+                  <div>
+                    <strong className="block text-foreground mb-1">Contact Number</strong>
+                    <span className="text-muted-foreground text-sm">+63 46 434 7689</span>
+                  </div>
+                </li>
+                <li className="flex items-start">
+                  <div className="w-10 h-10 rounded-full bg-muted flex items-center justify-center shrink-0 mr-4">
+                    <Mail className="w-5 h-5 text-accent" />
+                  </div>
+                  <div>
+                    <strong className="block text-foreground mb-1">Facebook</strong>
+                    <span className="text-muted-foreground text-sm">Ernest Funeral Services</span>
                   </div>
                 </li>
                 <li className="flex items-start">
@@ -183,8 +202,8 @@ export default function Contact() {
           </div>
           <div className="lg:col-span-3 bg-secondary/40 border border-border rounded-xl p-6 mt-4">
             <div className="flex flex-col md:flex-row md:items-center gap-6">
-              <div className="w-16 h-16 rounded-full bg-primary/10 flex items-center justify-center shrink-0">
-                <QrCode className="w-8 h-8 text-primary" />
+              <div className="w-24 h-24 rounded-xl overflow-hidden bg-white border border-border shrink-0">
+                <img src={gcashQr} alt="GCash QR code" className="w-full h-full object-contain" />
               </div>
               <div>
                 <h3 className="font-serif text-2xl text-primary mb-2">GCash payment support</h3>
