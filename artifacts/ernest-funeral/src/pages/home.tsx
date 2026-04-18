@@ -87,7 +87,7 @@ export default function Home() {
             <h2 className="text-3xl lg:text-4xl font-serif text-primary font-medium mb-4">Our Services</h2>
             <div className="w-12 h-1 bg-accent mx-auto mb-6" />
             <p className="text-muted-foreground text-lg">
-              We offer a range of customizable options to help you celebrate and honor the unique life of your loved one.
+              We offer a range of services to help you honor the unique life of your loved one.
             </p>
           </div>
 
@@ -103,11 +103,6 @@ export default function Home() {
                 title: "Cremation Options",
                 desc: "Flexible choices from direct cremation to full memorial services.",
                 img: `${import.meta.env.BASE_URL}images/services-cremation.png`
-              },
-              {
-                title: "Memorial Ceremonies",
-                desc: "Personalized celebrations of life focused on joyful memories.",
-                img: `${import.meta.env.BASE_URL}images/services-memorial.png`
               }
             ].map((service, i) => (
               <motion.div 
