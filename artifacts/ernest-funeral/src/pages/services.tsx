@@ -127,7 +127,6 @@ export default function Services() {
           </div>
         </section>
 
-        {/* Filters */}
         <div className="flex flex-wrap justify-center gap-2 mb-12">
           {categories.map((cat) => (
             <button
