@@ -67,7 +67,7 @@ export default function Home() {
                 <Shield className="w-8 h-8 text-primary" />
               </div>
               <h3 className="font-serif text-xl font-medium text-primary mb-2">Decades of Trust</h3>
-              <p className="text-muted-foreground text-sm">Over 40 years of dedicated service to our local community.</p>
+              <p className="text-muted-foreground text-sm">Over 30 years of dedicated service to our local community.</p>
             </div>
             <div className="flex flex-col items-center text-center p-6">
               <div className="w-16 h-16 rounded-full bg-secondary flex items-center justify-center mb-4">

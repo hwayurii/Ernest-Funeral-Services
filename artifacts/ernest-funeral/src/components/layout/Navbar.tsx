@@ -19,7 +19,6 @@ export function Navbar() {
     { name: "Services", path: "/services" },
     { name: "Packages", path: "/packages" },
     { name: "Obituaries", path: "/obituaries" },
-    { name: "Pre-Planning", path: "/pre-planning" },
     { name: "About", path: "/about" },
     { name: "Contact", path: "/contact" },
   ];
@@ -62,7 +61,7 @@ export function Navbar() {
         <div className="flex items-center space-x-4">
           <div className="hidden lg:flex items-center text-sm font-semibold text-primary mr-4">
             <Phone className="w-4 h-4 mr-2 text-accent" />
-            1-800-555-ERNEST
+            +63 46 434 7689
           </div>
           <Link
             href="/contact?type=immediate_need"

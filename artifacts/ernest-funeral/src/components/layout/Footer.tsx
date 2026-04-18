@@ -58,7 +58,6 @@ export function Footer() {
               <li><Link href="/services" className="text-primary-foreground/80 hover:text-accent transition-colors">Our Services</Link></li>
               <li><Link href="/packages" className="text-primary-foreground/80 hover:text-accent transition-colors">Funeral Packages</Link></li>
               <li><Link href="/obituaries" className="text-primary-foreground/80 hover:text-accent transition-colors">Obituaries &amp; Tributes</Link></li>
-              <li><Link href="/pre-planning" className="text-primary-foreground/80 hover:text-accent transition-colors">Pre-Planning Guide</Link></li>
               <li><Link href="/about" className="text-primary-foreground/80 hover:text-accent transition-colors">About Our Family</Link></li>
             </ul>
           </div>
