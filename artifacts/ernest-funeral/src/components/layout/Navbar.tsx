@@ -17,7 +17,6 @@ export function Navbar() {
   const navLinks = [
     { name: "Home", path: "/" },
     { name: "Services", path: "/services" },
-    { name: "Packages", path: "/packages" },
     { name: "Obituaries", path: "/obituaries" },
     { name: "About", path: "/about" },
     { name: "Contact", path: "/contact" },
