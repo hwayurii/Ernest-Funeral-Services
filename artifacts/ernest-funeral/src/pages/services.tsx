@@ -6,6 +6,7 @@ import starletStucoImage from "@assets/Rosor,_calla,_prärieklocka,_slöja__1777
 import yorkJuniorImage from "@assets/pexels-cottonbro-10485372_1777603858631.jpg";
 import scoutSeniorImage from "@assets/pexels-mario-wallner-107470762-12393546_1777603863559.jpg";
 import metalCasketImage from "@assets/Rest_well_mum_1777604060387.jpg";
+import semiMetalImage from "@assets/pexels-mario-wallner-107470762-12393700_1777604135349.jpg";
 
 export default function Services() {
   const { data: services, isLoading, error } = useListServices();
@@ -70,7 +71,7 @@ export default function Services() {
         "Free 40 pieces chairs for use during services",
         "Free 2 pieces tables for use during services",
       ],
-      image: metalCasketImage,
+      image: semiMetalImage,
     },
     {
       title: "Metal Casket",
