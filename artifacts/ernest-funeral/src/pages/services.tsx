@@ -2,10 +2,10 @@ import { useListServices } from "@workspace/api-client-react";
 import { PageHeader } from "@/components/layout/PageHeader";
 import { Link } from "wouter";
 import specialCasketImage from "@assets/pexels-pavel-danilyuk-7317683_1777603836907.jpg";
-import starletStucoImage from "@assets/pexels-rdne-8865418_1777603849722.jpg";
+import starletStucoImage from "@assets/Rosor,_calla,_prärieklocka,_slöja__1777604060388.jpg";
 import yorkJuniorImage from "@assets/pexels-cottonbro-10485372_1777603858631.jpg";
 import scoutSeniorImage from "@assets/pexels-mario-wallner-107470762-12393546_1777603863559.jpg";
-import metalCasketImage from "@assets/pexels-mario-wallner-107470762-12403305_1777603870295.jpg";
+import metalCasketImage from "@assets/Rest_well_mum_1777604060387.jpg";
 
 export default function Services() {
   const { data: services, isLoading, error } = useListServices();
