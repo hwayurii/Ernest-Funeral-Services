@@ -11,6 +11,7 @@ import Obituaries from "@/pages/obituaries";
 import ObituaryDetail from "@/pages/obituaries/[id]";
 import PrePlanning from "@/pages/pre-planning";
 import Contact from "@/pages/contact";
+import Inquiry from "@/pages/inquiry";
 import About from "@/pages/about";
 import NotFound from "@/pages/not-found";
 
@@ -32,6 +33,7 @@ function Router() {
       <Route path="/obituaries/:id" component={ObituaryDetail} />
       <Route path="/pre-planning" component={PrePlanning} />
       <Route path="/contact" component={Contact} />
+      <Route path="/inquiry" component={Inquiry} />
       <Route path="/about" component={About} />
       <Route component={NotFound} />
     </Switch>
