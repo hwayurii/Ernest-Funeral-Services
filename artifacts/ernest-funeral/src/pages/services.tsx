@@ -1,6 +1,11 @@
 import { useListServices } from "@workspace/api-client-react";
 import { PageHeader } from "@/components/layout/PageHeader";
 import { Link } from "wouter";
+import specialCasketImage from "@assets/pexels-pavel-danilyuk-7317683_1777603836907.jpg";
+import starletStucoImage from "@assets/pexels-rdne-8865418_1777603849722.jpg";
+import yorkJuniorImage from "@assets/pexels-cottonbro-10485372_1777603858631.jpg";
+import scoutSeniorImage from "@assets/pexels-mario-wallner-107470762-12393546_1777603863559.jpg";
+import metalCasketImage from "@assets/pexels-mario-wallner-107470762-12403305_1777603870295.jpg";
 
 export default function Services() {
   const { data: services, isLoading, error } = useListServices();
@@ -11,7 +16,7 @@ export default function Services() {
       subtitle: "Casket for kids",
       amount: "Service amount depends on negotiation or agreement",
       items: [],
-      image: `${import.meta.env.BASE_URL}images/package-special-casket.jpg`,
+      image: specialCasketImage,
     },
     {
       title: "Starlet / Stuco",
@@ -24,7 +29,7 @@ export default function Services() {
         "Free 15 pieces (5 gallon) mineral water",
         "Free 25 pieces chairs for use during services",
       ],
-      image: `${import.meta.env.BASE_URL}images/package-starlet-stuco.jpg`,
+      image: starletStucoImage,
     },
     {
       title: "York / Junior",
@@ -37,7 +42,7 @@ export default function Services() {
         "Free 20 pieces (5 gallon) mineral water",
         "Free 25 pieces chairs for use during services",
       ],
-      image: `${import.meta.env.BASE_URL}images/package-york-junior.jpg`,
+      image: yorkJuniorImage,
     },
     {
       title: "Scout / Senior",
@@ -51,7 +56,7 @@ export default function Services() {
         "Free 30 pieces chairs for use during services",
         "Free 1 piece table for use during services",
       ],
-      image: `${import.meta.env.BASE_URL}images/package-scout-senior.jpg`,
+      image: scoutSeniorImage,
     },
     {
       title: "Semi-metal",
@@ -65,7 +70,7 @@ export default function Services() {
         "Free 40 pieces chairs for use during services",
         "Free 2 pieces tables for use during services",
       ],
-      image: `${import.meta.env.BASE_URL}images/package-metal-casket.jpg`,
+      image: metalCasketImage,
     },
     {
       title: "Metal Casket",
@@ -79,7 +84,7 @@ export default function Services() {
         "Free picture frame",
         "Free 4 pieces tables for use during services",
       ],
-      image: `${import.meta.env.BASE_URL}images/package-metal-casket.jpg`,
+      image: metalCasketImage,
     },
   ];
 
