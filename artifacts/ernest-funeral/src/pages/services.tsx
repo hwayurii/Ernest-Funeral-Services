@@ -11,6 +11,7 @@ export default function Services() {
       subtitle: "Casket for kids",
       amount: "Service amount depends on negotiation or agreement",
       items: [],
+      image: `${import.meta.env.BASE_URL}images/package-special-casket.jpg`,
     },
     {
       title: "Starlet / Stuco",
@@ -23,6 +24,7 @@ export default function Services() {
         "Free 15 pieces (5 gallon) mineral water",
         "Free 25 pieces chairs for use during services",
       ],
+      image: `${import.meta.env.BASE_URL}images/package-starlet-stuco.jpg`,
     },
     {
       title: "York / Junior",
@@ -35,6 +37,7 @@ export default function Services() {
         "Free 20 pieces (5 gallon) mineral water",
         "Free 25 pieces chairs for use during services",
       ],
+      image: `${import.meta.env.BASE_URL}images/package-york-junior.jpg`,
     },
     {
       title: "Scout / Senior",
@@ -48,6 +51,7 @@ export default function Services() {
         "Free 30 pieces chairs for use during services",
         "Free 1 piece table for use during services",
       ],
+      image: `${import.meta.env.BASE_URL}images/package-scout-senior.jpg`,
     },
     {
       title: "Semi-metal",
@@ -61,6 +65,7 @@ export default function Services() {
         "Free 40 pieces chairs for use during services",
         "Free 2 pieces tables for use during services",
       ],
+      image: `${import.meta.env.BASE_URL}images/package-metal-casket.jpg`,
     },
     {
       title: "Metal Casket",
@@ -74,6 +79,7 @@ export default function Services() {
         "Free picture frame",
         "Free 4 pieces tables for use during services",
       ],
+      image: `${import.meta.env.BASE_URL}images/package-metal-casket.jpg`,
     },
   ];
 
@@ -98,7 +104,7 @@ export default function Services() {
               <div key={deal.title} className="group bg-white border border-border rounded-2xl overflow-hidden shadow-sm hover:shadow-elegant transition-all">
                 <div className="aspect-[4/3] bg-muted overflow-hidden">
                   <img
-                    src={`${import.meta.env.BASE_URL}images/services-burial.png`}
+                    src={deal.image}
                     alt={deal.title}
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
                   />
