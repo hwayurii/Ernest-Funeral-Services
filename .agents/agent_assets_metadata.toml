@@ -1,0 +1,32 @@
+uploads = []
+generated = []
+
+[[outputs]]
+id = "O-ESktIdDML7b2o2YfK1r"
+uri = "file://artifacts/ernest-funeral/public/images/package-special-casket.jpg"
+type = "image"
+title = "funeral casket in viewing room floral arrangement"
+
+[[outputs]]
+id = "iUXmREWEhTUmvG2bmlLeF"
+uri = "file://artifacts/ernest-funeral/public/images/package-starlet-stuco.jpg"
+type = "image"
+title = "half glass casket floral arrangement funeral"
+
+[[outputs]]
+id = "L1nR9J-12L2vzTz5jJl2e"
+uri = "file://artifacts/ernest-funeral/public/images/package-york-junior.jpg"
+type = "image"
+title = "full glass casket funeral chapel flowers"
+
+[[outputs]]
+id = "oGehQPScgVN0rJz9L3r3p"
+uri = "file://artifacts/ernest-funeral/public/images/package-scout-senior.jpg"
+type = "image"
+title = "funeral wake setup casket flowers"
+
+[[outputs]]
+id = "MAICzc4to1Jm79nYqM8qb"
+uri = "file://artifacts/ernest-funeral/public/images/package-metal-casket.jpg"
+type = "image"
+title = "metal casket funeral arrangement"
