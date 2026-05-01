@@ -105,9 +105,9 @@ export default function Services() {
             <p className="text-muted-foreground text-lg">Available package deals for traditional services.</p>
           </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+          <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-8 items-stretch">
             {packageDeals.map((deal) => (
-              <div key={deal.title} className="group bg-white border border-border rounded-2xl overflow-hidden shadow-sm hover:shadow-elegant transition-all">
+              <div key={deal.title} className="group bg-white border border-border rounded-2xl overflow-hidden shadow-sm hover:shadow-elegant transition-all h-full flex flex-col">
                 <div className="aspect-[4/3] bg-muted overflow-hidden">
                   <img
                     src={deal.image}
@@ -115,12 +115,32 @@ export default function Services() {
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
                   />
                 </div>
-                <div className="p-6 text-center">
-                  <h3 className="font-serif text-2xl font-semibold text-primary mb-2">{deal.title}</h3>
-                  <p className="text-sm text-muted-foreground leading-relaxed">{deal.subtitle}</p>
+                <div className="p-6 md:p-7 flex-1 flex flex-col">
+                  <div className="text-center mb-5">
+                    <h3 className="font-serif text-2xl font-semibold text-primary mb-2">{deal.title}</h3>
+                    <p className="text-sm text-muted-foreground leading-relaxed">{deal.subtitle}</p>
+                  </div>
+                  <div className="space-y-5 text-left flex-1">
+                    <div>
+                      <div className="text-xs uppercase tracking-[0.18em] text-muted-foreground mb-2">Service Amount</div>
+                      <div className="text-sm text-foreground leading-relaxed">{deal.amount}</div>
+                    </div>
+                    <div>
+                      <div className="text-xs uppercase tracking-[0.18em] text-muted-foreground mb-2">Package Deal</div>
+                      {deal.items.length > 0 ? (
+                        <ul className="space-y-2 text-sm text-foreground leading-relaxed list-disc pl-5">
+                          {deal.items.map((item) => (
+                            <li key={item}>{item}</li>
+                          ))}
+                        </ul>
+                      ) : (
+                        <p className="text-sm text-muted-foreground leading-relaxed"> </p>
+                      )}
+                    </div>
+                  </div>
                   <Link
                     href={`/inquiry?package=${encodeURIComponent(deal.title)}`}
-                    className="inline-block mt-5 text-sm text-primary/80 underline underline-offset-4 hover:text-primary transition-colors"
+                    className="inline-block mt-6 text-sm text-primary/80 underline underline-offset-4 hover:text-primary transition-colors self-start"
                   >
                     Inquire
                   </Link>
