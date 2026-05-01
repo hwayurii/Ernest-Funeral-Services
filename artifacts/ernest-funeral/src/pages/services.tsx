@@ -1,6 +1,6 @@
 import { useListServices } from "@workspace/api-client-react";
 import { PageHeader } from "@/components/layout/PageHeader";
-import { ArrowRight } from "lucide-react";
+import { Link } from "wouter";
 
 export default function Services() {
   const { data: services, isLoading, error } = useListServices();
@@ -101,7 +101,7 @@ export default function Services() {
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
             {packageDeals.map((deal) => (
-              <a key={deal.title} href="/contact#payment-section" className="group bg-white border border-border rounded-2xl overflow-hidden shadow-sm hover:shadow-elegant transition-all block">
+              <div key={deal.title} className="group bg-white border border-border rounded-2xl overflow-hidden shadow-sm hover:shadow-elegant transition-all">
                 <div className="aspect-[4/3] bg-muted overflow-hidden">
                   <img
                     src={`${import.meta.env.BASE_URL}images/services-burial.png`}
@@ -112,8 +112,14 @@ export default function Services() {
                 <div className="p-6 text-center">
                   <h3 className="font-serif text-2xl font-semibold text-primary mb-2">{deal.title}</h3>
                   <p className="text-sm text-muted-foreground leading-relaxed">{deal.subtitle}</p>
+                  <Link
+                    href={`/inquiry?package=${encodeURIComponent(deal.title)}`}
+                    className="inline-block mt-5 text-sm text-primary/80 underline underline-offset-4 hover:text-primary transition-colors"
+                  >
+                    Inquire
+                  </Link>
                 </div>
-              </a>
+              </div>
             ))}
           </div>
         </section>
