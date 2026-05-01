@@ -77,12 +77,6 @@ export default function Services() {
     },
   ];
 
-  const packageGallery = packageDeals.map((deal) => ({
-    title: deal.title,
-    description: deal.subtitle,
-    image: `${import.meta.env.BASE_URL}images/services-burial.png`,
-  }));
-
   return (
     <main className="flex-1 bg-background pb-24">
       <PageHeader 
@@ -123,34 +117,6 @@ export default function Services() {
             ))}
           </div>
         </section>
-
-        <div className="mt-20">
-          {isLoading ? (
-            <div className="text-center py-20 text-muted-foreground">Loading services...</div>
-          ) : error ? (
-            <div className="text-center py-20 text-destructive">
-              Failed to load services. Please try again later.
-            </div>
-          ) : (
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
-              {packageGallery.map((deal) => (
-                <div key={deal.title} className="bg-white border border-border rounded-2xl overflow-hidden shadow-sm">
-                  <div className="aspect-[4/3] bg-muted overflow-hidden">
-                    <img
-                      src={deal.image}
-                      alt={deal.title}
-                      className="w-full h-full object-cover"
-                    />
-                  </div>
-                  <div className="p-6 text-center">
-                    <h3 className="font-serif text-2xl font-semibold text-primary mb-2">{deal.title}</h3>
-                    <p className="text-sm text-muted-foreground leading-relaxed">{deal.description}</p>
-                  </div>
-                </div>
-              ))}
-            </div>
-          )}
-        </div>
       </div>
     </main>
   );
