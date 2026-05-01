@@ -148,6 +148,15 @@ export default function Services() {
               </div>
             ))}
           </div>
+
+          <div className="mt-8">
+            <div className="group bg-white border border-border rounded-2xl overflow-hidden shadow-sm hover:shadow-elegant transition-all h-full flex flex-col max-w-3xl mx-auto">
+              <div className="p-6 md:p-7 text-center flex-1 flex flex-col justify-center">
+                <h3 className="font-serif text-2xl font-semibold text-primary mb-2">Available Package Deals for Cremation Services</h3>
+                <p className="text-sm text-muted-foreground leading-relaxed">₱30,000</p>
+              </div>
+            </div>
+          </div>
         </section>
       </div>
     </main>
